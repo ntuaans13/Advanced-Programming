@@ -1,0 +1,6 @@
+5=7
+TT=123
+hihi=12
+6.0=32
+username=123
+timeout=3

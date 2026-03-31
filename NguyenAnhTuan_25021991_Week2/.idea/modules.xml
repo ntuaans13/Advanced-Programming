@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Bai2.1/Bai2.1.iml" filepath="$PROJECT_DIR$/Bai2.1/Bai2.1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/NguyenAnhTuan_25021991_Week2.iml" filepath="$PROJECT_DIR$/.idea/NguyenAnhTuan_25021991_Week2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/bai2.10/bai2.10.iml" filepath="$PROJECT_DIR$/bai2.10/bai2.10.iml" />
+      <module fileurl="file://$PROJECT_DIR$/bai2.2/bai2.2.iml" filepath="$PROJECT_DIR$/bai2.2/bai2.2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/bai2.3/bai2.3.iml" filepath="$PROJECT_DIR$/bai2.3/bai2.3.iml" />
+      <module fileurl="file://$PROJECT_DIR$/bai2.4/bai2.4.iml" filepath="$PROJECT_DIR$/bai2.4/bai2.4.iml" />
+      <module fileurl="file://$PROJECT_DIR$/bai2.5/bai2.5.iml" filepath="$PROJECT_DIR$/bai2.5/bai2.5.iml" />
+      <module fileurl="file://$PROJECT_DIR$/bai2.6/bai2.6.iml" filepath="$PROJECT_DIR$/bai2.6/bai2.6.iml" />
+      <module fileurl="file://$PROJECT_DIR$/bai2.7/bai2.7.iml" filepath="$PROJECT_DIR$/bai2.7/bai2.7.iml" />
+      <module fileurl="file://$PROJECT_DIR$/bai2.8/bai2.8.iml" filepath="$PROJECT_DIR$/bai2.8/bai2.8.iml" />
+      <module fileurl="file://$PROJECT_DIR$/bai2.9/bai2.9.iml" filepath="$PROJECT_DIR$/bai2.9/bai2.9.iml" />
+    </modules>
+  </component>
+</project>
